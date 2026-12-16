@@ -1,0 +1,33 @@
+{
+ "camera": {
+  "eye": [
+   3.3,
+   0.4,
+   1.7
+  ],
+  "target": [
+   1.4,
+   3.3,
+   1.2
+  ],
+  "hfov_deg": 95.0
+ },
+ "spp": 512,
+ "exposure": {
+  "luminaire": 17.57899519144538,
+  "daylight": 1.0821971990580268
+ },
+ "night_ev": 4.021817291380169,
+ "labels": {
+  "size_small": "size 0.6 x 0.15 m (4000 lm)",
+  "default": "as scanned: 1.2 x 0.3 m, 4000 lm, 5000 K",
+  "size_large": "size 2.4 x 0.6 m (4000 lm)",
+  "flux_2000": "output 2000 lm",
+  "flux_8000": "output 8000 lm",
+  "cct_2700": "colour 2700 K (warm)",
+  "cct_6500": "colour 6500 K (cool)",
+  "day": "day: sky through the north-facing windows",
+  "sun_left": "windows facing south, 10:00: sun from the left",
+  "sun_right": "windows facing south, 15:00: sun from the right"
+ }
+}

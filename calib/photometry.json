@@ -1,0 +1,20 @@
+{
+ "hdr_per_nit": 0.0008818993270397187,
+ "rho": 0.5,
+ "exposure_settings": {
+  "/rtx/post/tonemap/filmIso": 100.0,
+  "/rtx/post/tonemap/fNumber": 5.0,
+  "/rtx/post/tonemap/exposureTime": 0.019999999552965164,
+  "/rtx/post/tonemap/cameraShutter": 50.0
+ },
+ "checks": {
+  "dome_E_lux": 3141.592653589793,
+  "dome_expected_lux": 3141.592653589793,
+  "rect_E_lux": 104.84005853433914,
+  "rect_expected_lux": 107.14965629442766,
+  "sun_E_lux": 3127.4515945901894,
+  "sun_expected_lux": 3141.592653589793,
+  "rect_error_pct": -2.155487791526056,
+  "sun_error_pct": -0.45012388806821013
+ }
+}

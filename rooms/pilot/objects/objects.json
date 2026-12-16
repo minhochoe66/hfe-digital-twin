@@ -1,0 +1,525 @@
+[
+  {
+    "name": "chair_00",
+    "category": "chair",
+    "source": "roomplan",
+    "pos": [
+      1.8122611459108269,
+      3.8100897621737855,
+      0.0
+    ],
+    "yaw_deg": -179.99999,
+    "size": [
+      0.694,
+      0.428,
+      1.12
+    ],
+    "mass_kg": 8.0,
+    "static": false,
+    "floor_correction_m": -0.0037,
+    "triangles": 6237,
+    "roomplan_id": "C322C782-3338-44CE-8425-1F7CF6E253A1",
+    "roomplan_confidence": "medium",
+    "roomplan_size": [
+      0.52272,
+      0.59816,
+      1.11418
+    ]
+  },
+  {
+    "name": "misc_00",
+    "category": "misc",
+    "source": "scan_cluster",
+    "pos": [
+      1.0372844941286519,
+      0.7503270168806588,
+      0.0
+    ],
+    "yaw_deg": -89.99781799316406,
+    "size": [
+      1.4,
+      1.746,
+      1.823
+    ],
+    "mass_kg": 20.0,
+    "static": false,
+    "floor_correction_m": 0.0493,
+    "triangles": 17516
+  },
+  {
+    "name": "misc_01",
+    "category": "misc",
+    "source": "scan_cluster",
+    "pos": [
+      0.12766364320496662,
+      1.0126611125356666,
+      0.0
+    ],
+    "yaw_deg": -0.006402106955647469,
+    "size": [
+      0.158,
+      1.728,
+      2.694
+    ],
+    "mass_kg": 20.0,
+    "static": true,
+    "floor_correction_m": 0.0713,
+    "triangles": 14002
+  },
+  {
+    "name": "misc_02",
+    "category": "misc",
+    "source": "scan_cluster",
+    "pos": [
+      0.49483217879047237,
+      3.702335965044335,
+      0.0
+    ],
+    "yaw_deg": -52.32521057128906,
+    "size": [
+      0.688,
+      1.379,
+      0.622
+    ],
+    "mass_kg": 20.0,
+    "static": false,
+    "floor_correction_m": 0.016,
+    "triangles": 9479
+  },
+  {
+    "name": "misc_03",
+    "category": "misc",
+    "source": "scan_cluster",
+    "pos": [
+      2.7378785019697602,
+      0.42566580359562933,
+      0.0
+    ],
+    "yaw_deg": -13.094545364379883,
+    "size": [
+      0.744,
+      0.473,
+      1.402
+    ],
+    "mass_kg": 20.0,
+    "static": false,
+    "floor_correction_m": -0.0218,
+    "triangles": 8890
+  },
+  {
+    "name": "misc_04",
+    "category": "misc",
+    "source": "scan_cluster",
+    "pos": [
+      0.7625240757369558,
+      1.7451449794972818,
+      0.0
+    ],
+    "yaw_deg": -26.292558670043945,
+    "size": [
+      0.813,
+      0.669,
+      0.341
+    ],
+    "mass_kg": 11.14,
+    "static": false,
+    "floor_correction_m": 0.0568,
+    "triangles": 4409
+  },
+  {
+    "name": "misc_05",
+    "category": "misc",
+    "source": "scan_cluster",
+    "pos": [
+      2.924134414019018,
+      0.3633470816293739,
+      0.0
+    ],
+    "yaw_deg": -17.068845748901367,
+    "size": [
+      0.899,
+      0.405,
+      0.406
+    ],
+    "mass_kg": 8.86,
+    "static": false,
+    "floor_correction_m": -0.0229,
+    "triangles": 3900
+  },
+  {
+    "name": "misc_06",
+    "category": "misc",
+    "source": "scan_cluster",
+    "pos": [
+      0.6174666245089425,
+      0.9284218986373303,
+      0.0
+    ],
+    "yaw_deg": -67.39950561523438,
+    "size": [
+      0.957,
+      0.321,
+      0.466
+    ],
+    "mass_kg": 8.61,
+    "static": false,
+    "floor_correction_m": 0.0785,
+    "triangles": 2735
+  },
+  {
+    "name": "misc_07",
+    "category": "misc",
+    "source": "scan_cluster",
+    "pos": [
+      3.620146257897211,
+      4.515332674007588,
+      0.0
+    ],
+    "yaw_deg": -89.96812438964844,
+    "size": [
+      0.313,
+      0.134,
+      2.632
+    ],
+    "mass_kg": 6.64,
+    "static": true,
+    "floor_correction_m": 0.0084,
+    "triangles": 2591
+  },
+  {
+    "name": "misc_08",
+    "category": "misc",
+    "source": "scan_cluster",
+    "pos": [
+      3.245537978005377,
+      0.38495463707940825,
+      0.0
+    ],
+    "yaw_deg": -13.261609077453613,
+    "size": [
+      0.191,
+      0.272,
+      1.32
+    ],
+    "mass_kg": 4.12,
+    "static": true,
+    "floor_correction_m": -0.0232,
+    "triangles": 2137
+  },
+  {
+    "name": "misc_09",
+    "category": "misc",
+    "source": "scan_cluster",
+    "pos": [
+      4.080565440612383,
+      0.14278352844182257,
+      0.0
+    ],
+    "yaw_deg": -89.85175323486328,
+    "size": [
+      0.191,
+      0.255,
+      1.267
+    ],
+    "mass_kg": 3.71,
+    "static": true,
+    "floor_correction_m": -0.0632,
+    "triangles": 1662
+  },
+  {
+    "name": "misc_10",
+    "category": "misc",
+    "source": "scan_cluster",
+    "pos": [
+      2.6480292921116666,
+      4.034560829088686,
+      0.0
+    ],
+    "yaw_deg": -1.5025068521499634,
+    "size": [
+      0.092,
+      0.301,
+      0.811
+    ],
+    "mass_kg": 1.35,
+    "static": false,
+    "floor_correction_m": 0.0168,
+    "triangles": 795
+  },
+  {
+    "name": "misc_11",
+    "category": "misc",
+    "source": "scan_cluster",
+    "pos": [
+      3.578478995883785,
+      0.3703320875529792,
+      0.0
+    ],
+    "yaw_deg": -61.51741027832031,
+    "size": [
+      0.174,
+      0.291,
+      0.409
+    ],
+    "mass_kg": 1.24,
+    "static": false,
+    "floor_correction_m": -0.0139,
+    "triangles": 666
+  },
+  {
+    "name": "misc_12",
+    "category": "misc",
+    "source": "scan_cluster",
+    "pos": [
+      2.5443038792111947,
+      0.13796939248279855,
+      0.0
+    ],
+    "yaw_deg": -89.60778045654297,
+    "size": [
+      0.169,
+      0.13,
+      1.124
+    ],
+    "mass_kg": 1.49,
+    "static": true,
+    "floor_correction_m": -0.0195,
+    "triangles": 614
+  },
+  {
+    "name": "misc_13",
+    "category": "misc",
+    "source": "scan_cluster",
+    "pos": [
+      0.8072804351337548,
+      1.5896866685604587,
+      0.0
+    ],
+    "yaw_deg": -14.323919296264648,
+    "size": [
+      0.555,
+      0.172,
+      0.307
+    ],
+    "mass_kg": 1.76,
+    "static": false,
+    "floor_correction_m": -0.0372,
+    "triangles": 613
+  },
+  {
+    "name": "storage_00",
+    "category": "storage",
+    "source": "roomplan",
+    "pos": [
+      0.5757391412793315,
+      4.475804561555837,
+      0.0
+    ],
+    "yaw_deg": -0.0,
+    "size": [
+      1.039,
+      0.393,
+      1.567
+    ],
+    "mass_kg": 30.0,
+    "static": false,
+    "floor_correction_m": -0.0158,
+    "triangles": 17988,
+    "roomplan_id": "C2A929AF-2138-472C-A27A-34EACFDF2FC8",
+    "roomplan_confidence": "high",
+    "roomplan_size": [
+      0.93091,
+      0.35384,
+      1.48275
+    ]
+  },
+  {
+    "name": "storage_01",
+    "category": "storage",
+    "source": "roomplan",
+    "pos": [
+      3.264097149721443,
+      1.665718514157032,
+      0.0
+    ],
+    "yaw_deg": -117.72888,
+    "size": [
+      0.841,
+      0.498,
+      0.748
+    ],
+    "mass_kg": 30.0,
+    "static": false,
+    "floor_correction_m": -0.0244,
+    "triangles": 10543,
+    "roomplan_id": "A91B38DE-E7F5-46B2-B976-89C4C3E0AE57",
+    "roomplan_confidence": "low",
+    "roomplan_size": [
+      0.80251,
+      0.48732,
+      0.75739
+    ]
+  },
+  {
+    "name": "storage_02",
+    "category": "storage",
+    "source": "roomplan",
+    "pos": [
+      2.1872838519619044,
+      0.32800593772983777,
+      0.0
+    ],
+    "yaw_deg": -179.99998,
+    "size": [
+      0.595,
+      0.563,
+      0.778
+    ],
+    "mass_kg": 30.0,
+    "static": false,
+    "floor_correction_m": -0.0253,
+    "triangles": 4484,
+    "roomplan_id": "4C8007A5-A122-4FD7-A225-88E61447033A",
+    "roomplan_confidence": "low",
+    "roomplan_size": [
+      0.40896,
+      0.46633,
+      0.70113
+    ]
+  },
+  {
+    "name": "table_00",
+    "category": "table",
+    "source": "roomplan",
+    "pos": [
+      2.6721973831416506,
+      2.1321421134329435,
+      0.0
+    ],
+    "yaw_deg": -180.0,
+    "size": [
+      0.712,
+      0.66,
+      0.43
+    ],
+    "mass_kg": 25.0,
+    "static": false,
+    "floor_correction_m": -0.0276,
+    "triangles": 5178,
+    "roomplan_id": "2AAEECBA-06C1-4359-AEB9-2B6C095ECF9A",
+    "roomplan_confidence": "high",
+    "roomplan_size": [
+      0.63807,
+      0.63061,
+      0.50164
+    ]
+  },
+  {
+    "name": "table_01",
+    "category": "table",
+    "source": "roomplan",
+    "pos": [
+      3.0571256420678785,
+      4.421447244009538,
+      0.0
+    ],
+    "yaw_deg": 0.0,
+    "size": [
+      1.031,
+      0.502,
+      1.272
+    ],
+    "mass_kg": 25.0,
+    "static": false,
+    "floor_correction_m": -0.0316,
+    "triangles": 11382,
+    "roomplan_id": "6167E0C1-71C5-4C7D-B9F4-ADD4732C6240",
+    "roomplan_confidence": "high",
+    "roomplan_size": [
+      0.88879,
+      0.45884,
+      0.84743
+    ]
+  },
+  {
+    "name": "table_02",
+    "category": "table",
+    "source": "roomplan",
+    "pos": [
+      3.8514542481425695,
+      1.3020869506061619,
+      0.0
+    ],
+    "yaw_deg": -90.00001,
+    "size": [
+      1.729,
+      0.727,
+      1.139
+    ],
+    "mass_kg": 25.0,
+    "static": false,
+    "floor_correction_m": -0.0316,
+    "triangles": 23396,
+    "roomplan_id": "4BA325AE-E878-44E4-AD4C-E3645BAB337E",
+    "roomplan_confidence": "high",
+    "roomplan_size": [
+      1.55169,
+      0.69772,
+      0.75277
+    ]
+  },
+  {
+    "name": "table_03",
+    "category": "table",
+    "source": "roomplan",
+    "pos": [
+      1.8127821940918252,
+      4.235920519249016,
+      0.0
+    ],
+    "yaw_deg": -0.0,
+    "size": [
+      1.62,
+      0.868,
+      1.095
+    ],
+    "mass_kg": 25.0,
+    "static": false,
+    "floor_correction_m": -0.0053,
+    "triangles": 13123,
+    "roomplan_id": "8AF5515F-F82B-40AC-A9F0-B150121B8FA2",
+    "roomplan_confidence": "high",
+    "roomplan_size": [
+      1.43672,
+      0.82608,
+      0.80668
+    ]
+  },
+  {
+    "name": "table_04",
+    "category": "table",
+    "source": "roomplan",
+    "pos": [
+      3.820879914598091,
+      3.384525188630063,
+      0.0
+    ],
+    "yaw_deg": -90.0,
+    "size": [
+      1.617,
+      0.788,
+      1.265
+    ],
+    "mass_kg": 25.0,
+    "static": false,
+    "floor_correction_m": 0.0017,
+    "triangles": 18272,
+    "roomplan_id": "BDE72211-1A44-41E5-A8EE-D268CD39DA50",
+    "roomplan_confidence": "high",
+    "roomplan_size": [
+      1.57671,
+      0.75952,
+      0.84743
+    ]
+  }
+]

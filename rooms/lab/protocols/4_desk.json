@@ -1,0 +1,57 @@
+{
+ "name": "4_desk",
+ "purpose": "seated work at the left desk: upright typing, looking down at a phone, hunching (neck and trunk)",
+ "needs": "a chair at the left desk, facing the left wall; a phone",
+ "steps": [
+  {
+   "activity": "",
+   "say": "Get ready. Stand next to the chair.",
+   "seconds": 6
+  },
+  {
+   "activity": "neutral",
+   "say": "Stand upright, arms down.",
+   "seconds": 5
+  },
+  {
+   "activity": "sit",
+   "say": "Sit down on the chair.",
+   "seconds": 5
+  },
+  {
+   "activity": "type",
+   "say": "Type on the keyboard. Sit upright.",
+   "seconds": 20
+  },
+  {
+   "activity": "phone",
+   "say": "Look down at your phone in your lap.",
+   "seconds": 15
+  },
+  {
+   "activity": "hunch",
+   "say": "Lean forward towards the desk. Hunch over.",
+   "seconds": 15
+  },
+  {
+   "activity": "reach desk",
+   "say": "Reach to the far end of the desk. Hold.",
+   "seconds": 6
+  },
+  {
+   "activity": "type",
+   "say": "Sit upright and type again.",
+   "seconds": 10
+  },
+  {
+   "activity": "stand",
+   "say": "Stand up.",
+   "seconds": 5
+  },
+  {
+   "activity": "neutral",
+   "say": "Stand upright.",
+   "seconds": 4
+  }
+ ]
+}

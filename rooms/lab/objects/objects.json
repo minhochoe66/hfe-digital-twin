@@ -1,0 +1,224 @@
+[
+  {
+    "name": "column_00",
+    "category": "column",
+    "source": "roomplan",
+    "pos": [
+      3.6017090424571534,
+      4.357634582808917,
+      0.0
+    ],
+    "yaw_deg": 0.0,
+    "size": [
+      0.267,
+      0.342,
+      2.583
+    ],
+    "mass_kg": 14.14,
+    "static": false,
+    "floor_correction_m": 0.0219,
+    "triangles": 6855,
+    "roomplan_id": null,
+    "roomplan_confidence": "scan wall jog",
+    "roomplan_size": [
+      0.23999999999999974,
+      0.30000000000000027,
+      2.655
+    ]
+  },
+  {
+    "name": "misc_00",
+    "category": "misc",
+    "source": "scan_cluster",
+    "pos": [
+      3.1466328461194695,
+      3.9757396148460793,
+      0.0
+    ],
+    "yaw_deg": -49.52666473388672,
+    "size": [
+      0.596,
+      1.187,
+      2.583
+    ],
+    "mass_kg": 20.0,
+    "static": false,
+    "floor_correction_m": 0.0211,
+    "triangles": 13546
+  },
+  {
+    "name": "misc_01",
+    "category": "misc",
+    "source": "scan_cluster",
+    "pos": [
+      3.4885859192872903,
+      3.2979208413658045,
+      0.0
+    ],
+    "yaw_deg": -89.9914321899414,
+    "size": [
+      1.394,
+      0.503,
+      1.214
+    ],
+    "mass_kg": 20.0,
+    "static": false,
+    "floor_correction_m": 0.0181,
+    "triangles": 13132
+  },
+  {
+    "name": "misc_02",
+    "category": "misc",
+    "source": "scan_cluster",
+    "pos": [
+      3.0651345395906295,
+      4.461342912845754,
+      0.0
+    ],
+    "yaw_deg": -0.07726170122623444,
+    "size": [
+      0.843,
+      0.132,
+      2.589
+    ],
+    "mass_kg": 17.27,
+    "static": true,
+    "floor_correction_m": 0.0271,
+    "triangles": 5806
+  },
+  {
+    "name": "storage_00",
+    "category": "storage",
+    "source": "roomplan",
+    "pos": [
+      0.3152982950443748,
+      3.5504406049029846,
+      0.0
+    ],
+    "yaw_deg": 89.43586,
+    "size": [
+      0.455,
+      0.527,
+      0.602
+    ],
+    "mass_kg": 30.0,
+    "static": false,
+    "floor_correction_m": -0.0015,
+    "triangles": 5764,
+    "roomplan_id": "55DA507D-C31A-47E1-9FE9-E3342DE78E69",
+    "roomplan_confidence": "low",
+    "roomplan_size": [
+      0.48193,
+      0.50195,
+      0.52896
+    ]
+  },
+  {
+    "name": "storage_01",
+    "category": "storage",
+    "source": "roomplan",
+    "pos": [
+      3.312527703376474,
+      2.9249709157110098,
+      0.0
+    ],
+    "yaw_deg": -90.56416,
+    "size": [
+      0.563,
+      0.156,
+      0.765
+    ],
+    "mass_kg": 30.0,
+    "static": false,
+    "floor_correction_m": -0.0167,
+    "triangles": 2683,
+    "roomplan_id": "E349C484-35F4-45BD-A47B-10723A634457",
+    "roomplan_confidence": "low",
+    "roomplan_size": [
+      0.45886,
+      0.54247,
+      0.68145
+    ]
+  },
+  {
+    "name": "storage_02",
+    "category": "storage",
+    "source": "roomplan",
+    "pos": [
+      3.380593804955469,
+      1.810397789444301,
+      0.0
+    ],
+    "yaw_deg": -90.56415,
+    "size": [
+      2.226,
+      0.734,
+      0.8
+    ],
+    "mass_kg": 30.0,
+    "static": false,
+    "floor_correction_m": -0.0215,
+    "triangles": 21832,
+    "roomplan_id": "1BAE2BED-FF23-4219-8BD4-2D4DA590E335",
+    "roomplan_confidence": "low",
+    "roomplan_size": [
+      2.56543,
+      0.80047,
+      0.71381
+    ]
+  },
+  {
+    "name": "storage_03",
+    "category": "storage",
+    "source": "roomplan",
+    "pos": [
+      2.001048720698461,
+      4.42756836809496,
+      0.0
+    ],
+    "yaw_deg": -0.56415,
+    "size": [
+      1.288,
+      0.206,
+      0.796
+    ],
+    "mass_kg": 30.0,
+    "static": false,
+    "floor_correction_m": 0.0005,
+    "triangles": 6861,
+    "roomplan_id": "CEF0C12A-F33B-4119-9761-DBCB24FB2208",
+    "roomplan_confidence": "low",
+    "roomplan_size": [
+      1.28174,
+      0.30147,
+      0.70166
+    ]
+  },
+  {
+    "name": "table_00",
+    "category": "table",
+    "source": "roomplan",
+    "pos": [
+      0.43286374315934717,
+      2.1023543470705786,
+      0.0
+    ],
+    "yaw_deg": 89.43586,
+    "size": [
+      1.83,
+      0.786,
+      0.931
+    ],
+    "mass_kg": 25.0,
+    "static": false,
+    "floor_correction_m": 0.0005,
+    "triangles": 17187,
+    "roomplan_id": "302D27E4-85F3-441A-876F-BEA8182F606B",
+    "roomplan_confidence": "high",
+    "roomplan_size": [
+      1.81766,
+      0.81264,
+      0.73968
+    ]
+  }
+]

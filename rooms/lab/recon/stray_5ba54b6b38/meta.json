@@ -1,0 +1,13 @@
+{
+  "source": "raw/5ba54b6b38",
+  "frames_total": 10081,
+  "frames_fused": 2016,
+  "stride": 5,
+  "voxel": 0.02,
+  "trunc": 0.08,
+  "max_depth": 3.5,
+  "min_conf": 2,
+  "vertices": 190627,
+  "triangles": 374527,
+  "frame": "Stray ARKit world (+Y up, metres)"
+}

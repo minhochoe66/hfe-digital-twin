@@ -1,0 +1,10 @@
+condition,E_mean_lux,E_min_lux,E_max_lux,U0,points,spacing_m,share_500lux_pct,task_lux,task_xy,task_source,eye_luminance_mean,eye_luminance_p95,eye_luminance_max,spp
+baseline,1519.960,579.316,3619.636,0.381,195,0.250,100.000,1165.313,"[0.651, 2.159]",webcam sessions (typing),155.602,298.286,586.009,256
+night (lights only),170.695,47.533,413.046,0.278,195,0.250,0.000,170.011,"[0.651, 2.159]",webcam sessions (typing),16.680,30.057,156.613,256
+night + luminaire over the desk,357.408,116.731,637.042,0.327,195,0.250,23.590,691.630,"[0.651, 2.159]",webcam sessions (typing),49.997,85.365,321.954,256
+lights off (daylight),1349.255,521.892,3287.141,0.387,195,0.250,100.000,995.322,"[0.651, 2.159]",webcam sessions (typing),138.923,270.362,547.649,256
+window x1.5,1700.535,655.982,4130.904,0.386,195,0.250,100.000,1339.132,"[0.651, 2.159]",webcam sessions (typing),173.854,326.255,665.886,256
+"windows facing south, noon",9946.187,1025.507,37249.261,0.103,195,0.250,100.000,2002.067,"[0.651, 2.159]",webcam sessions (typing),250.082,488.157,3066.853,256
+"windows facing south, winter 09:00",4378.763,1312.070,17253.789,0.300,195,0.250,100.000,2363.109,"[0.651, 2.159]",webcam sessions (typing),365.003,789.484,2650.387,256
+"windows facing west, 16:00",9449.491,1526.427,21600.644,0.162,195,0.250,100.000,2383.935,"[0.651, 2.159]",webcam sessions (typing),368.153,740.717,2396.945,256
+"warm 3000 K (same lux, other colour)",1521.059,579.688,3621.650,0.381,195,0.250,100.000,1166.385,"[0.651, 2.159]",webcam sessions (typing),155.675,298.451,586.113,256

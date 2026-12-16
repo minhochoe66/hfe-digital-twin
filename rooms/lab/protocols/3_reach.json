@@ -1,0 +1,67 @@
+{
+ "name": "3_reach",
+ "purpose": "overhead reach, window and blind operation, side reach with a twist (shoulder load)",
+ "needs": "nothing",
+ "steps": [
+  {
+   "activity": "",
+   "say": "Get ready. Walk to the left window.",
+   "seconds": 8
+  },
+  {
+   "activity": "neutral",
+   "say": "Stand upright, arms down.",
+   "seconds": 5
+  },
+  {
+   "activity": "reach overhead",
+   "say": "Reach up to the top of the window with both hands. Hold.",
+   "seconds": 5
+  },
+  {
+   "activity": "neutral",
+   "say": "Arms down.",
+   "seconds": 3
+  },
+  {
+   "activity": "reach overhead",
+   "say": "Reach up again. Hold.",
+   "seconds": 5
+  },
+  {
+   "activity": "neutral",
+   "say": "Arms down.",
+   "seconds": 3
+  },
+  {
+   "activity": "window",
+   "say": "Open and close the window, or pull the blind.",
+   "seconds": 10
+  },
+  {
+   "activity": "walk",
+   "say": "Walk to the middle of the room.",
+   "seconds": 6
+  },
+  {
+   "activity": "side reach",
+   "say": "Reach far to your right side, turning your body. Hold.",
+   "seconds": 5
+  },
+  {
+   "activity": "neutral",
+   "say": "Stand upright.",
+   "seconds": 3
+  },
+  {
+   "activity": "side reach",
+   "say": "Reach far to your left side, turning your body. Hold.",
+   "seconds": 5
+  },
+  {
+   "activity": "neutral",
+   "say": "Stand upright.",
+   "seconds": 4
+  }
+ ]
+}

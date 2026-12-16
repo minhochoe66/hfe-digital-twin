@@ -1,0 +1,19 @@
+[package]
+version = "0.1.0"
+title = "Digital Twin Webcam Skeleton"
+description = "Live skeleton of the person seen by the webcam or the virtual occupant (UDP), replay of recorded sessions with REBA posture analysis and overload events"
+category = "Simulation"
+keywords = ["digital twin", "motion capture", "skeleton", "pose"]
+
+[dependencies]
+"omni.kit.uiapp" = {}
+"omni.ui" = {}
+"omni.usd" = {}
+
+[[python.module]]
+name = "twin.mocap"
+
+[settings]
+# where scripts/pose_stream.py / simulate_occupant.py send their datagrams (use host = "0.0.0.0" if it runs on another machine)
+exts."twin.mocap".host = "127.0.0.1"
+exts."twin.mocap".port = 9870

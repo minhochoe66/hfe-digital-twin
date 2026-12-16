@@ -1,0 +1,7 @@
+# .venv for tools/*.py except build_scene.py / verify_scene.py (those run with ~/isaacsim/python.sh)
+# uv venv .venv --python 3.10 && uv pip install --python .venv/bin/python -r requirements-geo.txt
+numpy==2.2.6
+scipy==1.15.3
+opencv-python-headless==5.0.0.93
+open3d==0.20.0
+pillow-heif==1.8.1

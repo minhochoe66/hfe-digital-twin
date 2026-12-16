@@ -1,0 +1,77 @@
+[
+ {
+  "check": "panel window exists",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "twin stage opened by the extension",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "window width applied live",
+  "ok": true,
+  "detail": "pane widths [2.1739]"
+ },
+ {
+  "check": "lumen converted to nits",
+  "ok": true,
+  "detail": "1768.4 nits"
+ },
+ {
+  "check": "luminaire added",
+  "ok": true,
+  "detail": "luminaire_04"
+ },
+ {
+  "check": "viewport move of a luminaire kept",
+  "ok": true,
+  "detail": "x 1.494"
+ },
+ {
+  "check": "bearing / time re-aim the sun",
+  "ok": true,
+  "detail": "sun az/el 256/55"
+ },
+ {
+  "check": "window facing follows bearing",
+  "ok": true,
+  "detail": "270 -> 90 deg"
+ },
+ {
+  "check": "wall reflectance live",
+  "ok": true,
+  "detail": "(0.5, 0.5, 0.5)"
+ },
+ {
+  "check": "ceiling height moves ceiling and luminaires",
+  "ok": true,
+  "detail": "ceiling centre 2.900, luminaire 2.800"
+ },
+ {
+  "check": "moved object saved",
+  "ok": true,
+  "detail": "[2.3123, 3.8101, 0.0]"
+ },
+ {
+  "check": "duplicated object saved",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "deleted object dropped",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "window / lights / bearing saved",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "real scene.json untouched",
+  "ok": true,
+  "detail": ""
+ }
+]

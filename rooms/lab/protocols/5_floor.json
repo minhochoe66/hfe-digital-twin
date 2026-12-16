@@ -1,0 +1,52 @@
+{
+ "name": "5_floor",
+ "purpose": "floor-level work at the low drawer next to the desk: kneeling vs stooping (knees vs back)",
+ "needs": "nothing (the drawer unit at the far end of the left desk)",
+ "steps": [
+  {
+   "activity": "",
+   "say": "Get ready. Walk to the drawer unit at the end of the desk.",
+   "seconds": 8
+  },
+  {
+   "activity": "neutral",
+   "say": "Stand upright, face the drawer.",
+   "seconds": 5
+  },
+  {
+   "activity": "kneel",
+   "say": "Kneel down and open the lowest drawer. Stay there.",
+   "seconds": 8
+  },
+  {
+   "activity": "stand",
+   "say": "Stand up.",
+   "seconds": 4
+  },
+  {
+   "activity": "crouch",
+   "say": "Crouch down to the lowest drawer. Hold.",
+   "seconds": 6
+  },
+  {
+   "activity": "stand",
+   "say": "Stand up.",
+   "seconds": 4
+  },
+  {
+   "activity": "stoop",
+   "say": "Bend your back down to the lowest drawer, legs straight. Hold.",
+   "seconds": 6
+  },
+  {
+   "activity": "stand",
+   "say": "Stand up.",
+   "seconds": 4
+  },
+  {
+   "activity": "neutral",
+   "say": "Stand upright.",
+   "seconds": 4
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "ceiling": 2.63,
+  "frames_with_bright_ceiling_hits": 26,
+  "frames_scanned": 2521,
+  "lights": [
+    {
+      "name": "luminaire_00",
+      "center": [
+        1.4300000667572021,
+        3.5799999237060547,
+        2.63
+      ],
+      "size": [
+        0.30000007152557373,
+        0.2799999713897705
+      ],
+      "yaw_deg": 0.0,
+      "blob_area_m2": 0.0876,
+      "max_frames": 15
+    }
+  ]
+}

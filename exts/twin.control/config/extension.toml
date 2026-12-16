@@ -1,0 +1,14 @@
+[package]
+version = "0.1.0"
+title = "Digital Twin Control"
+description = "Live editing of the room twin (luminaires, windows, daylight, surfaces) with save-back to scene/scene.json"
+category = "Simulation"
+keywords = ["digital twin", "lighting"]
+
+[dependencies]
+"omni.kit.uiapp" = {}
+"omni.ui" = {}
+"omni.usd" = {}
+
+[[python.module]]
+name = "twin.control"

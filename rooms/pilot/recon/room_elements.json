@@ -1,0 +1,470 @@
+{
+  "frame": {
+    "up": "+Z",
+    "units": "m",
+    "floor_z": 0.0,
+    "origin": "min corner of the floor polygon bounding box",
+    "axes": "walls parallel to X/Y (yaw chosen with |rotation| <= 45 deg from RoomPlan's ARKit frame)"
+  },
+  "source": {
+    "roomplan": "data/openplan3d-scan-95B4A1EC-AACC-4131-B38A-3EF3445984AE-99A2D45E-20261015_171648/payload/file_00543.json",
+    "stray": "data/02991fb373"
+  },
+  "room": {
+    "polygon": [
+      [
+        4.26141,
+        4.24508
+      ],
+      [
+        3.73404,
+        4.24508
+      ],
+      [
+        3.73404,
+        4.71861
+      ],
+      [
+        -0.0,
+        4.71861
+      ],
+      [
+        -0.0,
+        -0.0
+      ],
+      [
+        4.26141,
+        0.0
+      ]
+    ],
+    "polygon_note": "counter-clockwise; edge k runs from polygon[k] to polygon[k+1]",
+    "wall_height_roomplan": 2.805,
+    "ceiling_height_stray": 2.7053
+  },
+  "walls": [
+    {
+      "index": 0,
+      "start": [
+        4.26141,
+        4.24508
+      ],
+      "end": [
+        3.73404,
+        4.24508
+      ],
+      "length": 0.52737,
+      "inward_normal": [
+        -0.0,
+        -1.0
+      ],
+      "wall_id": "E70D1280-BB59-4E7E-86FA-3A885A8F4BF6",
+      "height": 2.805,
+      "bottom_z": -0.0,
+      "confidence": "high",
+      "match_error": 0.0
+    },
+    {
+      "index": 1,
+      "start": [
+        3.73404,
+        4.24508
+      ],
+      "end": [
+        3.73404,
+        4.71861
+      ],
+      "length": 0.47353,
+      "inward_normal": [
+        -1.0,
+        0.0
+      ],
+      "wall_id": "00191338-D265-4167-A576-5D8C7113A682",
+      "height": 2.805,
+      "bottom_z": -0.0,
+      "confidence": "high",
+      "match_error": 0.0
+    },
+    {
+      "index": 2,
+      "start": [
+        3.73404,
+        4.71861
+      ],
+      "end": [
+        -0.0,
+        4.71861
+      ],
+      "length": 3.73404,
+      "inward_normal": [
+        -0.0,
+        -1.0
+      ],
+      "wall_id": "B2484B83-A35A-435C-B58C-778C0A9B772A",
+      "height": 2.805,
+      "bottom_z": -0.0,
+      "confidence": "high",
+      "match_error": 0.0
+    },
+    {
+      "index": 3,
+      "start": [
+        -0.0,
+        4.71861
+      ],
+      "end": [
+        -0.0,
+        -0.0
+      ],
+      "length": 4.71861,
+      "inward_normal": [
+        1.0,
+        0.0
+      ],
+      "wall_id": "9E5FC7BD-E2CA-412E-8A27-A904F7204AD5",
+      "height": 2.805,
+      "bottom_z": -0.0,
+      "confidence": "high",
+      "match_error": 0.0
+    },
+    {
+      "index": 4,
+      "start": [
+        -0.0,
+        -0.0
+      ],
+      "end": [
+        4.26141,
+        0.0
+      ],
+      "length": 4.26141,
+      "inward_normal": [
+        -0.0,
+        1.0
+      ],
+      "wall_id": "789A207F-3B6F-4325-AD92-39D278C327B7",
+      "height": 2.805,
+      "bottom_z": -0.0,
+      "confidence": "high",
+      "match_error": 0.0
+    },
+    {
+      "index": 5,
+      "start": [
+        4.26141,
+        0.0
+      ],
+      "end": [
+        4.26141,
+        4.24508
+      ],
+      "length": 4.24508,
+      "inward_normal": [
+        -1.0,
+        -0.0
+      ],
+      "wall_id": "FBCF6C65-91D4-4326-B536-DA5145F62376",
+      "height": 2.805,
+      "bottom_z": -0.0,
+      "confidence": "high",
+      "match_error": 0.0
+    }
+  ],
+  "openings": [
+    {
+      "type": "door",
+      "id": "4A228035-2B73-49C2-9AB6-C64D2A8DAEAD",
+      "wall": 4,
+      "offset": 0.70389,
+      "width": 0.82755,
+      "height": 2.35151,
+      "sill": -0.0,
+      "confidence": "high",
+      "is_open": false,
+      "distance_to_wall": 0.0
+    },
+    {
+      "type": "window",
+      "id": "77B8D659-035F-4A49-AED3-242247960275",
+      "wall": 3,
+      "offset": 0.13692,
+      "width": 2.71742,
+      "height": 1.77008,
+      "sill": 0.90952,
+      "confidence": "medium",
+      "is_open": null,
+      "distance_to_wall": 0.0
+    }
+  ],
+  "openings_note": "offset = distance along the wall from edge start to the opening's near side; sill = bottom height",
+  "objects": [
+    {
+      "name": "table_00",
+      "id": "2AAEECBA-06C1-4359-AEB9-2B6C095ECF9A",
+      "category": "table",
+      "attributes": {
+        "TableShapeType": "rectangular",
+        "TableType": "unidentified"
+      },
+      "confidence": "high",
+      "parent": null,
+      "center": [
+        2.62056,
+        2.15708,
+        0.25082
+      ],
+      "size": [
+        0.63807,
+        0.63061,
+        0.50164
+      ],
+      "yaw_deg": -180.0,
+      "tilt_deg": 0.01985,
+      "bottom_z": -0.0
+    },
+    {
+      "name": "chair_00",
+      "id": "C322C782-3338-44CE-8425-1F7CF6E253A1",
+      "category": "chair",
+      "attributes": {
+        "ChairArmType": "existing",
+        "ChairBackType": "existing",
+        "ChairLegType": "star",
+        "ChairType": "swivel"
+      },
+      "confidence": "medium",
+      "parent": "8AF5515F-F82B-40AC-A9F0-B150121B8FA2",
+      "center": [
+        1.81273,
+        3.98225,
+        0.55709
+      ],
+      "size": [
+        0.52272,
+        0.59816,
+        1.11418
+      ],
+      "yaw_deg": -179.99999,
+      "tilt_deg": 0.02562,
+      "bottom_z": -0.0
+    },
+    {
+      "name": "table_01",
+      "id": "6167E0C1-71C5-4C7D-B9F4-ADD4732C6240",
+      "category": "table",
+      "attributes": {
+        "TableShapeType": "lShaped",
+        "TableType": "unidentified"
+      },
+      "confidence": "high",
+      "parent": "BDE72211-1A44-41E5-A8EE-D268CD39DA50",
+      "center": [
+        3.04034,
+        4.4892,
+        0.42371
+      ],
+      "size": [
+        0.88879,
+        0.45884,
+        0.84743
+      ],
+      "yaw_deg": 0.0,
+      "tilt_deg": 0.03624,
+      "bottom_z": -0.0
+    },
+    {
+      "name": "table_02",
+      "id": "4BA325AE-E878-44E4-AD4C-E3645BAB337E",
+      "category": "table",
+      "attributes": {
+        "TableShapeType": "rectangular",
+        "TableType": "unidentified"
+      },
+      "confidence": "high",
+      "parent": null,
+      "center": [
+        3.91255,
+        1.3055,
+        0.37638
+      ],
+      "size": [
+        1.55169,
+        0.69772,
+        0.75277
+      ],
+      "yaw_deg": -90.00001,
+      "tilt_deg": 0.01985,
+      "bottom_z": 0.0
+    },
+    {
+      "name": "storage_00",
+      "id": "C2A929AF-2138-472C-A27A-34EACFDF2FC8",
+      "category": "storage",
+      "attributes": {
+        "StorageType": "shelf"
+      },
+      "confidence": "high",
+      "parent": null,
+      "center": [
+        0.5863,
+        4.54169,
+        0.74137
+      ],
+      "size": [
+        0.93091,
+        0.35384,
+        1.48275
+      ],
+      "yaw_deg": -0.0,
+      "tilt_deg": 0.01985,
+      "bottom_z": -0.0
+    },
+    {
+      "name": "storage_01",
+      "id": "A91B38DE-E7F5-46B2-B976-89C4C3E0AE57",
+      "category": "storage",
+      "attributes": {
+        "StorageType": "cabinet"
+      },
+      "confidence": "low",
+      "parent": null,
+      "center": [
+        3.19586,
+        1.62736,
+        0.3787
+      ],
+      "size": [
+        0.80251,
+        0.48732,
+        0.75739
+      ],
+      "yaw_deg": -117.72888,
+      "tilt_deg": 0.01985,
+      "bottom_z": -0.0
+    },
+    {
+      "name": "storage_02",
+      "id": "4C8007A5-A122-4FD7-A225-88E61447033A",
+      "category": "storage",
+      "attributes": {
+        "StorageType": "cabinet"
+      },
+      "confidence": "low",
+      "parent": null,
+      "center": [
+        2.18724,
+        0.29183,
+        0.35056
+      ],
+      "size": [
+        0.40896,
+        0.46633,
+        0.70113
+      ],
+      "yaw_deg": -179.99998,
+      "tilt_deg": 0.02562,
+      "bottom_z": -0.0
+    },
+    {
+      "name": "table_03",
+      "id": "8AF5515F-F82B-40AC-A9F0-B150121B8FA2",
+      "category": "table",
+      "attributes": {
+        "TableShapeType": "rectangular",
+        "TableType": "unidentified"
+      },
+      "confidence": "high",
+      "parent": null,
+      "center": [
+        1.81273,
+        4.30557,
+        0.40334
+      ],
+      "size": [
+        1.43672,
+        0.82608,
+        0.80668
+      ],
+      "yaw_deg": -0.0,
+      "tilt_deg": 0.01985,
+      "bottom_z": -0.0
+    },
+    {
+      "name": "table_04",
+      "id": "BDE72211-1A44-41E5-A8EE-D268CD39DA50",
+      "category": "table",
+      "attributes": {
+        "TableShapeType": "lShaped",
+        "TableType": "unidentified"
+      },
+      "confidence": "high",
+      "parent": null,
+      "center": [
+        3.88165,
+        3.45673,
+        0.42371
+      ],
+      "size": [
+        1.57671,
+        0.75952,
+        0.84743
+      ],
+      "yaw_deg": -90.0,
+      "tilt_deg": 0.03624,
+      "bottom_z": -0.0
+    }
+  ],
+  "transforms": {
+    "room_from_roomplan_arkit": [
+      [
+        0.87561,
+        0.0,
+        0.48302,
+        1.57209
+      ],
+      [
+        0.48302,
+        0.0,
+        -0.87561,
+        1.60599
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        1.43539
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "room_from_stray_arkit": [
+      [
+        0.99701,
+        0.0,
+        -0.07726,
+        1.77199
+      ],
+      [
+        -0.07726,
+        0.0,
+        -0.99701,
+        2.54505
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        1.45319
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "T_room_from_stray_arkit": [
+    [
+      0.99992,
+      0.0,
+      0.01291,
+      2.69543
+    ],
+    [
+      0.01291,
+      0.0,
+      -0.99992,
+      1.83377
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      1.48276
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "stray_floor_y_arkit": -1.483,
+  "stray_ceiling_y_arkit": 1.1452,
+  "candidates": [
+    {
+      "k": 0,
+      "yaw_deg": 0.73948,
+      "fitness": 0.62134,
+      "rmse": 0.01686,
+      "furniture": 0.68443,
+      "score": 0.96356
+    },
+    {
+      "k": 2,
+      "yaw_deg": -179.26716,
+      "fitness": 0.60786,
+      "rmse": 0.01681,
+      "furniture": 0.62173,
+      "score": 0.91872
+    },
+    {
+      "k": 3,
+      "yaw_deg": -89.17852,
+      "fitness": 0.45724,
+      "rmse": 0.01422,
+      "furniture": 0.29047,
+      "score": 0.60248
+    },
+    {
+      "k": 1,
+      "yaw_deg": 89.75074,
+      "fitness": 0.4538,
+      "rmse": 0.01516,
+      "furniture": 0.1799,
+      "score": 0.54375
+    }
+  ],
+  "quality": {
+    "walls": [
+      {
+        "edge": 0,
+        "length": 0.952,
+        "points": 137,
+        "offset_median_m": 0.028,
+        "offset_mad_m": 0.0042
+      },
+      {
+        "edge": 1,
+        "points": 0
+      },
+      {
+        "edge": 2,
+        "length": 4.3,
+        "points": 6318,
+        "offset_median_m": -0.0141,
+        "offset_mad_m": 0.0151
+      },
+      {
+        "edge": 3,
+        "points": 0
+      },
+      {
+        "edge": 4,
+        "length": 0.32,
+        "points": 61,
+        "offset_median_m": -0.0008,
+        "offset_mad_m": 0.0108
+      },
+      {
+        "edge": 5,
+        "length": 3.521,
+        "points": 4418,
+        "offset_median_m": -0.0069,
+        "offset_mad_m": 0.036
+      },
+      {
+        "edge": 6,
+        "length": 3.604,
+        "points": 6451,
+        "offset_median_m": -0.0054,
+        "offset_mad_m": 0.0037
+      }
+    ],
+    "floor_z_p5_p50_p95": [
+      -0.0222,
+      -0.0002,
+      0.0242
+    ],
+    "ceiling_height_stray_m": 2.628,
+    "ceiling_z_p10_p50_p90": [
+      2.5996,
+      2.6278,
+      2.6479
+    ],
+    "wall_height_roomplan_m": 2.655,
+    "ceiling_coverage": 0.41,
+    "objects": [
+      {
+        "name": "storage_00",
+        "confidence": "low",
+        "points_in_box": 1045,
+        "roomplan_top_z": 0.529,
+        "scan_top_z_p98": 0.578
+      },
+      {
+        "name": "storage_01",
+        "confidence": "low",
+        "points_in_box": 585,
+        "roomplan_top_z": 0.681,
+        "scan_top_z_p98": 0.722
+      },
+      {
+        "name": "storage_02",
+        "confidence": "low",
+        "points_in_box": 6232,
+        "roomplan_top_z": 0.714,
+        "scan_top_z_p98": 0.741
+      },
+      {
+        "name": "storage_03",
+        "confidence": "low",
+        "points_in_box": 1764,
+        "roomplan_top_z": 0.702,
+        "scan_top_z_p98": 0.751
+      },
+      {
+        "name": "table_00",
+        "confidence": "high",
+        "points_in_box": 5295,
+        "roomplan_top_z": 0.74,
+        "scan_top_z_p98": 0.78
+      }
+    ]
+  }
+}

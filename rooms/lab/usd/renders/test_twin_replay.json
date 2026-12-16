@@ -1,0 +1,67 @@
+[
+ {
+  "check": "session loaded with its analysis",
+  "ok": true,
+  "detail": "83 s, 5 overload events: neck@10s, trunk@42s, upper_arm_l@58s, upper_arm_r@58s, legs@70s"
+ },
+ {
+  "check": "replay controls built in the panel",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "path and event pins drawn, only in the session layer",
+  "ok": true,
+  "detail": "23 overlay prims"
+ },
+ {
+  "check": "replayed skeleton follows the recording",
+  "ok": true,
+  "detail": "worst joint offset 0.00 mm"
+ },
+ {
+  "check": "play advances the cursor",
+  "ok": true,
+  "detail": "82.40 -> 82.86 s"
+ },
+ {
+  "check": "event neck at 10.7 s: joint drawn red",
+  "ok": true,
+  "detail": "neck__head [0.189 0.013 0.013], near table_00"
+ },
+ {
+  "check": "event trunk at 43.2 s: joint drawn red",
+  "ok": true,
+  "detail": "pelvis__neck [0.631 0.044 0.044], near storage_00"
+ },
+ {
+  "check": "event upper_arm_l at 59.3 s: joint drawn red",
+  "ok": true,
+  "detail": "l_shoulder__l_elbow [0.631 0.044 0.044], near window #0"
+ },
+ {
+  "check": "event upper_arm_r at 61.9 s: joint drawn red",
+  "ok": true,
+  "detail": "r_shoulder__r_elbow [0.631 0.044 0.044], near window #0"
+ },
+ {
+  "check": "event legs at 72.1 s: joint drawn red",
+  "ok": true,
+  "detail": "l_knee__l_ankle [0.189 0.013 0.013], near misc_01"
+ },
+ {
+  "check": "moved cabinet: the same recording is re-located",
+  "ok": true,
+  "detail": "stoop event near storage_00 -> table_00"
+ },
+ {
+  "check": "re-simulated in the changed twin: the occupant goes to the cabinet's new place",
+  "ok": true,
+  "detail": "stoop event moved 2.41 m, now near storage_00"
+ },
+ {
+  "check": "back to live: overlays removed",
+  "ok": true,
+  "detail": ""
+ }
+]

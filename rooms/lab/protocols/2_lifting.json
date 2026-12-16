@@ -1,0 +1,86 @@
+{
+ "name": "2_lifting",
+ "purpose": "stoop vs squat lifting of a box from the floor (trunk vs knee load), carrying",
+ "needs": "a box (about 12 kg) on the floor in the middle of the room (between the two floor markers)",
+ "steps": [
+  {
+   "activity": "",
+   "say": "Get ready. Stand next to the box, face the left wall.",
+   "seconds": 7
+  },
+  {
+   "activity": "neutral",
+   "say": "Stand upright, arms down.",
+   "seconds": 5
+  },
+  {
+   "activity": "stoop",
+   "say": "Stoop: legs straight, bend your back to the box. Hold.",
+   "seconds": 5
+  },
+  {
+   "activity": "stand",
+   "say": "Stand up.",
+   "seconds": 4
+  },
+  {
+   "activity": "stoop",
+   "say": "Stoop again. Hold.",
+   "seconds": 5
+  },
+  {
+   "activity": "stand",
+   "say": "Stand up.",
+   "seconds": 4
+  },
+  {
+   "activity": "squat",
+   "say": "Squat: bend your knees, back straight. Hold.",
+   "seconds": 5
+  },
+  {
+   "activity": "stand",
+   "say": "Stand up.",
+   "seconds": 4
+  },
+  {
+   "activity": "squat",
+   "say": "Squat again. Hold.",
+   "seconds": 5
+  },
+  {
+   "activity": "stand",
+   "say": "Stand up.",
+   "seconds": 4
+  },
+  {
+   "activity": "lift",
+   "say": "Squat and lift the box.",
+   "seconds": 5,
+   "load_kg": 12.0
+  },
+  {
+   "activity": "carry",
+   "say": "Carry the box to the desk.",
+   "seconds": 6,
+   "load_kg": 12.0
+  },
+  {
+   "activity": "place",
+   "say": "Put the box on the desk.",
+   "seconds": 4,
+   "load_kg": 12.0
+  },
+  {
+   "activity": "stoop",
+   "say": "Take the box back to the floor, bending your back.",
+   "seconds": 8,
+   "load_kg": 12.0
+  },
+  {
+   "activity": "neutral",
+   "say": "Stand upright.",
+   "seconds": 4
+  }
+ ]
+}

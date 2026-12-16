@@ -1,0 +1,27 @@
+# Python environments and caches (recreate with requirements-geo.txt / requirements-pose.txt)
+.venv/
+.venv-pose/
+__pycache__/
+*.pyc
+
+# Raw scans (~400 MB; rgb.mp4 is over GitHub's 100 MB file limit) and the meshes fused from them
+data/
+raw/
+**/recon/stray_*/*.ply
+
+# MediaPipe models: download command in README.md
+models/
+
+# Webcam skeleton sessions (personal motion data, webcam video) and webcam exposure brackets of the room
+recordings/
+captures/
+*.zip
+# a webcam still with the participant in view
+rooms/lab/results/postures/localization_check_markers.jpg
+
+# Backups written by the Digital Twin panel
+*.bak
+
+# Result videos and their per-frame renders (webcam footage of the participant, GBs; kept locally,
+# see rooms/<room>/results/INDEX.md)
+**/results/videos/

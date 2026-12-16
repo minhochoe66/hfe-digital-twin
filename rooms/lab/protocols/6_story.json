@@ -1,0 +1,85 @@
+{
+ "name": "6_story",
+ "purpose": "a natural office sequence for the demo video",
+ "needs": "the box (about 12 kg) on the floor in the middle, a chair at the left desk",
+ "steps": [
+  {
+   "activity": "",
+   "say": "Get ready. Start at the bottom of the picture, near the camera.",
+   "seconds": 6
+  },
+  {
+   "activity": "walk",
+   "say": "Walk to the desk.",
+   "seconds": 6
+  },
+  {
+   "activity": "sit",
+   "say": "Sit down.",
+   "seconds": 4
+  },
+  {
+   "activity": "type",
+   "say": "Type on the keyboard.",
+   "seconds": 15
+  },
+  {
+   "activity": "phone",
+   "say": "Check your phone.",
+   "seconds": 10
+  },
+  {
+   "activity": "stand",
+   "say": "Stand up.",
+   "seconds": 4
+  },
+  {
+   "activity": "walk",
+   "say": "Walk to the box.",
+   "seconds": 5
+  },
+  {
+   "activity": "lift",
+   "say": "Squat and lift the box.",
+   "seconds": 5,
+   "load_kg": 12.0
+  },
+  {
+   "activity": "carry",
+   "say": "Carry the box to the right table.",
+   "seconds": 6,
+   "load_kg": 12.0
+  },
+  {
+   "activity": "place",
+   "say": "Put it on the table.",
+   "seconds": 4,
+   "load_kg": 12.0
+  },
+  {
+   "activity": "walk",
+   "say": "Walk to the window.",
+   "seconds": 7
+  },
+  {
+   "activity": "reach overhead",
+   "say": "Reach up to the top of the window. Hold.",
+   "seconds": 5
+  },
+  {
+   "activity": "window",
+   "say": "Open and close the window, or pull the blind.",
+   "seconds": 8
+  },
+  {
+   "activity": "walk",
+   "say": "Walk back to the camera.",
+   "seconds": 8
+  },
+  {
+   "activity": "neutral",
+   "say": "Stand upright.",
+   "seconds": 4
+  }
+ ]
+}

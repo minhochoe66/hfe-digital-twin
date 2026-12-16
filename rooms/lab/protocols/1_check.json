@@ -1,0 +1,62 @@
+{
+ "name": "1_check",
+ "purpose": "neutral reference, localization at known floor points (markers 5 and 6), walking path",
+ "needs": "nothing; floor markers 5 and 6 stay on the floor",
+ "steps": [
+  {
+   "activity": "",
+   "say": "Get ready. Stand in the middle of the room.",
+   "seconds": 6
+  },
+  {
+   "activity": "neutral",
+   "say": "Stand upright, face the camera, arms down.",
+   "seconds": 6
+  },
+  {
+   "activity": "walk",
+   "say": "Walk to floor marker five.",
+   "seconds": 6
+  },
+  {
+   "activity": "on marker 5",
+   "say": "Stand on marker five. Hold still.",
+   "seconds": 6
+  },
+  {
+   "activity": "walk",
+   "say": "Walk to floor marker six.",
+   "seconds": 6
+  },
+  {
+   "activity": "on marker 6",
+   "say": "Stand on marker six. Hold still.",
+   "seconds": 6
+  },
+  {
+   "activity": "t-pose",
+   "say": "Arms out to the sides.",
+   "seconds": 5
+  },
+  {
+   "activity": "arms up",
+   "say": "Both arms straight up.",
+   "seconds": 5
+  },
+  {
+   "activity": "neutral",
+   "say": "Arms down. Stand upright.",
+   "seconds": 4
+  },
+  {
+   "activity": "walk",
+   "say": "Walk a slow loop around the room, twice.",
+   "seconds": 34
+  },
+  {
+   "activity": "neutral",
+   "say": "Stop in the middle. Stand upright.",
+   "seconds": 5
+  }
+ ]
+}

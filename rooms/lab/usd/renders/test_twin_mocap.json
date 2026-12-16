@@ -1,0 +1,67 @@
+[
+ {
+  "check": "panel window exists",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "listening",
+  "ok": true,
+  "detail": "udp://127.0.0.1:9871"
+ },
+ {
+  "check": "joint sphere follows the landmark",
+  "ok": true,
+  "detail": "r_wrist at [1.981 2.859 1.373]"
+ },
+ {
+  "check": "bone capsule spans its bone",
+  "ok": true,
+  "detail": "length 0.260 m"
+ },
+ {
+  "check": "shown",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "kinematic collider",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "only in the session layer",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "panel shows joint angles",
+  "ok": true,
+  "detail": "elbow_flex_r 90.0"
+ },
+ {
+  "check": "coloured by side: left blue, right orange",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "coloured by load level: trunk red, neck amber, right upper arm red, forearm neutral",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "walking skeleton pushes a dynamic body",
+  "ok": true,
+  "detail": "ball moved 69 cm along +Y"
+ },
+ {
+  "check": "hidden after the stream stops",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "webcam camera at the calibrated pose",
+  "ok": true,
+  "detail": ""
+ }
+]

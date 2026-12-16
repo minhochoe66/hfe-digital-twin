@@ -1,0 +1,19 @@
+{
+ "E_mean_lux": 1521.0591846420537,
+ "E_min_lux": 579.6878220460462,
+ "E_max_lux": 3621.649903044704,
+ "U0": 0.3811079988859621,
+ "points": 195,
+ "spacing_m": 0.25,
+ "share_500lux_pct": 100.0,
+ "task_lux": 1166.3854032208992,
+ "task_xy": [
+  0.651,
+  2.159
+ ],
+ "task_source": "webcam sessions (typing)",
+ "eye_luminance_mean": 155.6753732323066,
+ "eye_luminance_p95": 298.4514366024637,
+ "eye_luminance_max": 586.1125746532862,
+ "spp": 256
+}

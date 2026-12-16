@@ -1,0 +1,7 @@
+# .venv-pose for the webcam skeleton (tools/calibrate_camera.py, pose_stream.py, test_mocap.py).
+# Separate from .venv: mediapipe pulls opencv-contrib-python, which would clash with .venv's opencv-python-headless.
+# uv venv .venv-pose --python 3.10 && uv pip install --python .venv-pose/bin/python -r requirements-pose.txt
+mediapipe==1.1.1
+opencv-contrib-python==5.0.0.93
+numpy==2.2.6
+imageio-ffmpeg==0.8.1          # H.264 for the presentation videos (scripts/make_videos.py)

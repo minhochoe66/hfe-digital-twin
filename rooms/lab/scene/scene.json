@@ -1,0 +1,376 @@
+{
+  "version": 1,
+  "units": "m",
+  "up_axis": "Z",
+  "frame": "room frame: floor z = 0, walls parallel to X/Y, origin at the floor polygon's bounding-box min corner",
+  "room": {
+    "polygon": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        3.7908,
+        0.0
+      ],
+      [
+        3.7908,
+        4.5763
+      ],
+      [
+        0.0,
+        4.5763
+      ]
+    ],
+    "polygon_note": "counter-clockwise; wall k runs from polygon[k] to polygon[k+1]",
+    "height": 2.63,
+    "height_note": "LiDAR fused ceiling (Stray Scanner). RoomPlan reported 2.655 m but never looked up - verify with a tape measure.",
+    "wall_thickness": 0.12,
+    "slab_thickness": 0.2,
+    "room_y_bearing_deg": 0.0,
+    "room_y_bearing_note": "assumed: compass bearing (deg clockwise from north) of the room's +Y axis. Rotating it re-orients the window relative to the sun.",
+    "closing_wall": 0,
+    "closing_wall_note": "wall 0 closes the side the scan left open (0% scanned); the space continues there in reality"
+  },
+  "openings": [
+    {
+      "type": "window",
+      "wall": 2,
+      "offset": 2.0361,
+      "width": 1.2891,
+      "height": 1.7529,
+      "sill": 0.8721,
+      "glass": true,
+      "roomplan_confidence": "medium"
+    },
+    {
+      "type": "window",
+      "wall": 2,
+      "offset": 0.417,
+      "width": 1.2655,
+      "height": 1.7451,
+      "sill": 0.8799,
+      "glass": true,
+      "roomplan_confidence": "medium"
+    }
+  ],
+  "materials": {
+    "wall": {
+      "reflectance": 0.7,
+      "roughness": 0.9,
+      "assumed": true
+    },
+    "ceiling": {
+      "reflectance": 0.8,
+      "roughness": 0.9,
+      "assumed": true
+    },
+    "floor": {
+      "reflectance": 0.3,
+      "roughness": 0.7,
+      "assumed": true
+    },
+    "door": {
+      "color": [
+        0.42,
+        0.3,
+        0.2
+      ],
+      "roughness": 0.6,
+      "assumed": true
+    },
+    "luminaire": {
+      "reflectance": 0.85,
+      "roughness": 0.4,
+      "assumed": true
+    },
+    "glass": {
+      "transmittance": 0.8,
+      "assumed": true
+    }
+  },
+  "lights": [
+    {
+      "name": "luminaire_00",
+      "type": "rect",
+      "center": [
+        1.43,
+        3.58
+      ],
+      "size": [
+        1.2,
+        0.3
+      ],
+      "yaw_deg": 0.0,
+      "lumen": 4000.0,
+      "cct": 5000.0,
+      "on": true,
+      "assumed": [
+        "size",
+        "lumen",
+        "cct"
+      ],
+      "size_detected": [
+        0.3,
+        0.28
+      ],
+      "source": "detected from scan (saturated pixels on the ceiling)"
+    }
+  ],
+  "lights_note": "Rect lights emit downward from the panel face. Isaac Sim 5.1 has no photometric light API, so the builder converts lumen -> luminance L = lumen / (pi * w * h) [nits]; this conversion is uncalibrated until the calibration scene is run.",
+  "daylight": {
+    "enabled": true,
+    "latitude": 37.5665,
+    "longitude": 126.978,
+    "utc_offset_h": 9,
+    "datetime": "2026-10-15T12:00",
+    "sun_illuminance_lux": 70000.0,
+    "sky_illuminance_lux": 15000.0,
+    "assumed": [
+      "latitude",
+      "longitude",
+      "datetime",
+      "sun_illuminance_lux",
+      "sky_illuminance_lux"
+    ],
+    "note": "placeholder site/time and clear-sky levels; set from the real site and conditions"
+  },
+  "objects": [
+    {
+      "name": "column_00",
+      "category": "column",
+      "source": "roomplan",
+      "asset": "objects/column_00/column_00.usd",
+      "mesh": "objects/column_00/column_00.npz",
+      "pos": [
+        3.6017,
+        4.3576,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "size": [
+        0.267,
+        0.342,
+        2.583
+      ],
+      "mass_kg": 14.14,
+      "static": true,
+      "dynamic": false
+    },
+    {
+      "name": "misc_00",
+      "category": "misc",
+      "source": "scan_cluster",
+      "asset": "objects/misc_00/misc_00.usd",
+      "mesh": "objects/misc_00/misc_00.npz",
+      "pos": [
+        3.1466,
+        3.9757,
+        0.0
+      ],
+      "yaw_deg": -49.53,
+      "size": [
+        0.596,
+        1.187,
+        2.583
+      ],
+      "mass_kg": 20.0,
+      "static": false,
+      "dynamic": false
+    },
+    {
+      "name": "misc_01",
+      "category": "misc",
+      "source": "scan_cluster",
+      "asset": "objects/misc_01/misc_01.usd",
+      "mesh": "objects/misc_01/misc_01.npz",
+      "pos": [
+        3.4886,
+        3.2979,
+        0.0
+      ],
+      "yaw_deg": -89.99,
+      "size": [
+        1.394,
+        0.503,
+        1.214
+      ],
+      "mass_kg": 20.0,
+      "static": false,
+      "dynamic": false
+    },
+    {
+      "name": "misc_02",
+      "category": "misc",
+      "source": "scan_cluster",
+      "asset": "objects/misc_02/misc_02.usd",
+      "mesh": "objects/misc_02/misc_02.npz",
+      "pos": [
+        3.0651,
+        4.4613,
+        0.0
+      ],
+      "yaw_deg": -0.08,
+      "size": [
+        0.843,
+        0.132,
+        2.589
+      ],
+      "mass_kg": 17.27,
+      "static": true,
+      "dynamic": false
+    },
+    {
+      "name": "storage_00",
+      "category": "storage",
+      "source": "roomplan",
+      "asset": "objects/storage_00/storage_00.usd",
+      "mesh": "objects/storage_00/storage_00.npz",
+      "pos": [
+        0.3153,
+        3.5504,
+        0.0
+      ],
+      "yaw_deg": 89.44,
+      "size": [
+        0.455,
+        0.527,
+        0.602
+      ],
+      "mass_kg": 30.0,
+      "static": false,
+      "dynamic": false
+    },
+    {
+      "name": "storage_01",
+      "category": "storage",
+      "source": "roomplan",
+      "asset": "objects/storage_01/storage_01.usd",
+      "mesh": "objects/storage_01/storage_01.npz",
+      "pos": [
+        3.3125,
+        2.925,
+        0.0
+      ],
+      "yaw_deg": -90.56,
+      "size": [
+        0.563,
+        0.156,
+        0.765
+      ],
+      "mass_kg": 30.0,
+      "static": false,
+      "dynamic": false
+    },
+    {
+      "name": "storage_02",
+      "category": "storage",
+      "source": "roomplan",
+      "asset": "objects/storage_02/storage_02.usd",
+      "mesh": "objects/storage_02/storage_02.npz",
+      "pos": [
+        3.3806,
+        1.8104,
+        0.0
+      ],
+      "yaw_deg": -90.56,
+      "size": [
+        2.226,
+        0.734,
+        0.8
+      ],
+      "mass_kg": 30.0,
+      "static": false,
+      "dynamic": false
+    },
+    {
+      "name": "storage_03",
+      "category": "storage",
+      "source": "roomplan",
+      "asset": "objects/storage_03/storage_03.usd",
+      "mesh": "objects/storage_03/storage_03.npz",
+      "pos": [
+        2.001,
+        4.4276,
+        0.0
+      ],
+      "yaw_deg": -0.56,
+      "size": [
+        1.288,
+        0.206,
+        0.796
+      ],
+      "mass_kg": 30.0,
+      "static": false,
+      "dynamic": false
+    },
+    {
+      "name": "table_00",
+      "category": "table",
+      "source": "roomplan",
+      "asset": "objects/table_00/table_00.usd",
+      "mesh": "objects/table_00/table_00.npz",
+      "pos": [
+        0.4329,
+        2.1024,
+        0.0
+      ],
+      "yaw_deg": 89.44,
+      "size": [
+        1.83,
+        0.786,
+        0.931
+      ],
+      "mass_kg": 25.0,
+      "static": false,
+      "dynamic": false
+    },
+    {
+      "name": "chair_00",
+      "category": "chair",
+      "source": "added (parametric chair): the chair used in the 4_desk and 6_story sessions, placed where the sitter's pelvis was",
+      "asset": "objects/chair_00/chair_00.usd",
+      "mesh": "objects/chair_00/chair_00.npz",
+      "pos": [
+        0.96,
+        2.34,
+        0.0
+      ],
+      "yaw_deg": -140.0,
+      "size": [
+        0.591,
+        0.621,
+        0.955
+      ],
+      "mass_kg": 12.0,
+      "static": false,
+      "dynamic": false
+    }
+  ],
+  "objects_note": "static: fixed fixture (no rigid body). Otherwise kinematic by default: stays where scanned, collides with its exact scan mesh, and is rearranged by editing pos/yaw (or moving it in Isaac Sim). dynamic: true makes it fall/be pushed (convex-decomposition collider).",
+  "sensors": {
+    "height": 0.8,
+    "spacing": 0.5,
+    "wall_margin": 0.3,
+    "note": "virtual lux-meter grid at work-plane height (positions only for now)"
+  },
+  "reference_scan": {
+    "mesh": "scene/reference_scan.npz",
+    "asset": "usd/reference_scan.usd",
+    "visible": false
+  },
+  "webcam": {
+    "position": [
+      3.325,
+      -0.193,
+      2.282
+    ],
+    "look_at": [
+      2.417,
+      2.441,
+      1.169
+    ],
+    "hfov_deg": 80.1,
+    "note": "from calib/camera.json (ArUco calibration with room edges and room-axis lines, 2026-11-04); beyond the closing wall, where the real room continues"
+  }
+}
